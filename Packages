@@ -1,0 +1,13 @@
+Package: luma-desktop
+Version: 1.0.1
+Architecture: amd64
+Maintainer: LJ Studio <miteshdevloper@users.noreply.github.com>
+Depends: python3-gi, gir1.2-nm-1.0, gir1.2-gtk-3.0, network-manager, network-manager-applet, xfce4-terminal, sudo, libgtk-4-1
+Filename: ./luma-desktop_1.0.1_amd64.deb
+Size: 1240868
+MD5sum: 7988fbdc05b45228bdd1ebb422717db6
+SHA1: 3c0f30bdbe2618814e4232290bb03851609a3936
+SHA256: dbbf5c500f592710f76e07ec004be05cf90eb39b98959a1a1c957dcd03b58eeb
+Description: Luma desktop applications, network picker and stable updater
+ For existing Luma OS 1.0 amd64 installations only.
+

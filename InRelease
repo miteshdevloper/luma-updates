@@ -1,0 +1,25 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Date: Fri, 01 Jan 2027 08:52:53 +0000
+Origin: LJ-Studio-Luma
+MD5Sum:
+ 57b47d4849047503fecb54bc95fa0042              590 Packages
+ 62c8c16fecf6a960084603dd4c69ab28              428 Packages.gz
+SHA1:
+ 12db891dd5af3e78dabb9520617c9d02d588b961              590 Packages
+ 65dcf1595ff0ccc6ed7322106bcd7b0e83fec2a0              428 Packages.gz
+SHA256:
+ 6e82f8764a40c1243bf81d22053ea69eb387d93fb6d42a9adf40695c81f2244a              590 Packages
+ a8695bbf09177a557d9d84e0089904d171df3255a4d26ab2857a0a2f97c0e781              428 Packages.gz
+SHA512:
+ a88db475eab3effcc2503ffefa27aaae08258fd5048a31ace1b2902bfb46cc1bee8c20efbdb3181e647933ac4dab70f87e6880f941558464839368351f13bbe5              590 Packages
+ 2e9be16ce208cc2ea989505a1b5b82bf465d01239aefa51b11e1167c2dcfdafaeb758dbad3e5500d2f4eb4bf2f3a3b6cf40281d2d85ce7881fb02b6930d7451c              428 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTzuemQ5MNmv1KDYgZGsuBr+XfY+gUCazdpZQAKCRBGsuBr+XfY
++mvJAQCWw2Dm7lwAQieAaziciBw0Vc9jl54YHTm4ncQnVQ2HtAD+PMU8eGeQq7Mo
+5Eb3+ST46imEoR6M+jF5uLbN5xDshw0=
+=sGva
+-----END PGP SIGNATURE-----
