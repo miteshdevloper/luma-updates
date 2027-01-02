@@ -2,24 +2,24 @@
 Hash: SHA512
 
 Architectures: amd64
-Date: Sat, 02 Jan 2027 13:13:40 +0000
+Date: Sat, 02 Jan 2027 13:33:40 +0000
 Origin: LJ-Studio-Luma
 MD5Sum:
- 3b1e43f8089171b38df7341d6de8c327             2360 Packages
- c95d62a591f116b4decc2a4aa8c3a258              752 Packages.gz
+ 19fc72b5c8921ca8d54e432305dcc2a5             2950 Packages
+ 3ac2c4077c94895242168902e8c18567              856 Packages.gz
 SHA1:
- 82f2643ef5ad9427f5ac9353c6a9c08f610ab5bb             2360 Packages
- d295e239fe509f3ebe7746390ccee69a79566f4e              752 Packages.gz
+ 092e3fefecedfbc94adf74d9cc61bdd52d22c6fa             2950 Packages
+ 250dca78fb2b39b4d24df04f7cec21ec6414d5da              856 Packages.gz
 SHA256:
- e454784cd3a4ccfd832437e509076a887d816c45175e6a00e084cdc84e332703             2360 Packages
- d7a6c776e2657e03051d6f7bea2d6499a3d5b3f6ae99c94a8a67b41a9911d2bb              752 Packages.gz
+ 086d0444be6f11af6da8baf14404f8054dc496607301421224ee1ae94731a42a             2950 Packages
+ 7fda8811e11d8c5b1e5ca87fa11d22aaadd59017e08c13105c22013824c997ab              856 Packages.gz
 SHA512:
- 26cfaad7d8dee4816a58ac3673f47761eade95c19e10a4eb1eb75037aae71d5c19530c932eea297a3eeadbfb8a2c2d7c5aa5a9fbe6df81bd252a6abda288b1dd             2360 Packages
- 4ca53bb6a88b07dd18ffd027588fbac837f0dcf489294a11a3c72bbccbdb697bb200f39e198d0389b28d04c2a83f301976efc73225076d1fbbcebd37e0830179              752 Packages.gz
+ aae01439f265d8f3ad919a17e2e98ee74fc507e1f03b3e1691b5bfe4af492642e4774cdbb96b0804a6ea24fd7701c3438ce54002345604f9107ee672ef3e9616             2950 Packages
+ 32529d1856f7f26719a9e09bb5420e9e73d1507e6ccd21bd4919aa8ff282ed860c8f976c0058e1a95b1107c71ba9e548be619b07b5c23741f8b5992eb412d231              856 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTzuemQ5MNmv1KDYgZGsuBr+XfY+gUCazj4BAAKCRBGsuBr+XfY
-+u6WAQCpAWRXYuNoSeoZ6jY27bJtR0EH76P4HSp0vkwPyskQsAEA8s44Aa9vUnDR
-ZaJLc9mpd5cJg7HgzrAdc+CJhXmOegA=
-=Twxn
+iHUEARYKAB0WIQTzuemQ5MNmv1KDYgZGsuBr+XfY+gUCazj8tAAKCRBGsuBr+XfY
++o3XAQDJ41TuBIA9LZXCsj2VxJl8MzL/0o4WsiNZdM9GQc+QUgEA8v4gkqSQqwtQ
+rSw29HhBvZpbulZOhNLOdA6PZCp7KgQ=
+=aB2l
 -----END PGP SIGNATURE-----

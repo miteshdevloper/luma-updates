@@ -39,3 +39,9 @@ Archive signing fingerprint: `F3B9 E990 E4C3 66BF 5283 6206 46B2 E06B F977 D8FA`
 Luma 1.0.4 — reliability, recovery, Office depth, security updates, utilities, and performance improvements.
 
 SHA-256: d27129c99b5ec903f17bf06b4c33ddcbf14cdd4ef4d1b1080df2d7e6a274c977
+
+## 1.0.5
+
+Luma 1.0.5 — fix desktop widgets disappearing during XFCE startup.
+
+SHA-256: eaa347cc1f879965edf84a3b6b31359d71a60b2671af9fe4967cda58e058f0e3
