@@ -2,24 +2,24 @@
 Hash: SHA512
 
 Architectures: amd64
-Date: Sat, 02 Jan 2027 06:29:18 +0000
+Date: Sat, 02 Jan 2027 13:13:40 +0000
 Origin: LJ-Studio-Luma
 MD5Sum:
- 8510967b8b88675fc7c845916ecc8485             1770 Packages
- 57ea4f30c56a1e1bf4a119b2aa8582cf              645 Packages.gz
+ 3b1e43f8089171b38df7341d6de8c327             2360 Packages
+ c95d62a591f116b4decc2a4aa8c3a258              752 Packages.gz
 SHA1:
- adb8b87d8133a082646fe31bb4d7b3abf73edc8f             1770 Packages
- 3a3ff7c7db72db46af2892560c5f59bdcf46c950              645 Packages.gz
+ 82f2643ef5ad9427f5ac9353c6a9c08f610ab5bb             2360 Packages
+ d295e239fe509f3ebe7746390ccee69a79566f4e              752 Packages.gz
 SHA256:
- 77d04d229ee079135e7d5371eab957610115885a45a4b510b48b5164e373e184             1770 Packages
- 63b5c117b2ea314d233c7b38b00c6a60d58e1ee412183b8ff854bbf81e222a28              645 Packages.gz
+ e454784cd3a4ccfd832437e509076a887d816c45175e6a00e084cdc84e332703             2360 Packages
+ d7a6c776e2657e03051d6f7bea2d6499a3d5b3f6ae99c94a8a67b41a9911d2bb              752 Packages.gz
 SHA512:
- 185974246d1eed790998ca527a91d69a813ad4878fb45b943fc678154caadb85953facc29cd212a964e62a6ed74539a7b3581e5530491c819d8b32d9ae98e179             1770 Packages
- 055902babb7063f454297b2a174b61b8d7a2a2eb187d2339b792ee7bf7a23cdb01934fc0379948407d706ee52a571ff5497eca896040df5b136a06973d810920              645 Packages.gz
+ 26cfaad7d8dee4816a58ac3673f47761eade95c19e10a4eb1eb75037aae71d5c19530c932eea297a3eeadbfb8a2c2d7c5aa5a9fbe6df81bd252a6abda288b1dd             2360 Packages
+ 4ca53bb6a88b07dd18ffd027588fbac837f0dcf489294a11a3c72bbccbdb697bb200f39e198d0389b28d04c2a83f301976efc73225076d1fbbcebd37e0830179              752 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTzuemQ5MNmv1KDYgZGsuBr+XfY+gUCaziZPgAKCRBGsuBr+XfY
-+qzFAQCz6589yzCqddREHB0+DZ66Zh0Hug+p5Y/sRgseCoc87gD+Lg/OdMCoGKSr
-yc5mesCjmrielrmlAwvXuH3V67PpAwE=
-=4rJL
+iHUEARYKAB0WIQTzuemQ5MNmv1KDYgZGsuBr+XfY+gUCazj4BAAKCRBGsuBr+XfY
++u6WAQCpAWRXYuNoSeoZ6jY27bJtR0EH76P4HSp0vkwPyskQsAEA8s44Aa9vUnDR
+ZaJLc9mpd5cJg7HgzrAdc+CJhXmOegA=
+=Twxn
 -----END PGP SIGNATURE-----

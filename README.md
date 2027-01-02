@@ -33,3 +33,9 @@ echo '4c62e6dbbffba3dca5e5ffd62e3dfe918682b57d027894c8575a8a8113e36471  luma-des
 If verification fails, stop. Sign out and back in after installation. The package includes the public archive key and configures APT to use the stable channel. The first download relies on your independent checksum check; subsequent updates use signed APT metadata.
 
 Archive signing fingerprint: `F3B9 E990 E4C3 66BF 5283 6206 46B2 E06B F977 D8FA`.
+
+## 1.0.4
+
+Luma 1.0.4 — reliability, recovery, Office depth, security updates, utilities, and performance improvements.
+
+SHA-256: d27129c99b5ec903f17bf06b4c33ddcbf14cdd4ef4d1b1080df2d7e6a274c977
