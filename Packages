@@ -11,3 +11,16 @@ SHA256: dbbf5c500f592710f76e07ec004be05cf90eb39b98959a1a1c957dcd03b58eeb
 Description: Luma desktop applications, network picker and stable updater
  For existing Luma OS 1.0 amd64 installations only.
 
+Package: luma-desktop
+Version: 1.0.2
+Architecture: amd64
+Maintainer: LJ Studio <miteshdevloper@users.noreply.github.com>
+Depends: python3-gi, gir1.2-nm-1.0, gir1.2-gtk-3.0, network-manager, network-manager-applet, xfce4-terminal, sudo, libgtk-4-1
+Filename: ./luma-desktop_1.0.2_amd64.deb
+Size: 1289380
+MD5sum: cd707d2fc7f0fab61797df8f22221a3d
+SHA1: 19485cd1a17724ea54497268f9b2d80fd91d9aee
+SHA256: f29310235ef93339f686ff18ac9a2c05d9a16a9337334c22096d59d2cf3fe7ed
+Description: Luma desktop applications, network picker and stable updater
+ For existing Luma OS 1.0 amd64 installations only.
+

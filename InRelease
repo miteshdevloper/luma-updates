@@ -2,24 +2,24 @@
 Hash: SHA512
 
 Architectures: amd64
-Date: Fri, 01 Jan 2027 08:52:53 +0000
+Date: Sat, 02 Jan 2027 05:34:24 +0000
 Origin: LJ-Studio-Luma
 MD5Sum:
- 57b47d4849047503fecb54bc95fa0042              590 Packages
- 62c8c16fecf6a960084603dd4c69ab28              428 Packages.gz
+ 04ec16ab7e6db6d746b49bd250cc8395             1180 Packages
+ cbee8b2a091d19ac8d0760a22a136892              542 Packages.gz
 SHA1:
- 12db891dd5af3e78dabb9520617c9d02d588b961              590 Packages
- 65dcf1595ff0ccc6ed7322106bcd7b0e83fec2a0              428 Packages.gz
+ 48bc38e1de4f2b19a068085f0412e1c3ab7b7438             1180 Packages
+ 1c8fc2c0432561c5d06511881cec30a66659c3b9              542 Packages.gz
 SHA256:
- 6e82f8764a40c1243bf81d22053ea69eb387d93fb6d42a9adf40695c81f2244a              590 Packages
- a8695bbf09177a557d9d84e0089904d171df3255a4d26ab2857a0a2f97c0e781              428 Packages.gz
+ 292b2c8285f86826e3057158bc1968f2c7f7982508fbc129688f3f2c458d4432             1180 Packages
+ 6e14482b1b8fee9dd816e6972920f7b2beebc0d0d69b5a1b334346e6f25da928              542 Packages.gz
 SHA512:
- a88db475eab3effcc2503ffefa27aaae08258fd5048a31ace1b2902bfb46cc1bee8c20efbdb3181e647933ac4dab70f87e6880f941558464839368351f13bbe5              590 Packages
- 2e9be16ce208cc2ea989505a1b5b82bf465d01239aefa51b11e1167c2dcfdafaeb758dbad3e5500d2f4eb4bf2f3a3b6cf40281d2d85ce7881fb02b6930d7451c              428 Packages.gz
+ 895bf54cd57ae21127cc1cf545f850ad9a6951ff0b84a2c1ec1409212b1555ef8809ce0eb9ac94c6ba7d1020733f79d2250d3bd87c4723d02baaaedc1fee268c             1180 Packages
+ 48a188910775104a1c79879aef7f30a04c4278ffa28bf0ea57c1cf6e7123a32e8aea9046cb669e1e03087d1f1f8d7623d351880e79f632199fa324cd10a5b5c3              542 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTzuemQ5MNmv1KDYgZGsuBr+XfY+gUCazdpZQAKCRBGsuBr+XfY
-+mvJAQCWw2Dm7lwAQieAaziciBw0Vc9jl54YHTm4ncQnVQ2HtAD+PMU8eGeQq7Mo
-5Eb3+ST46imEoR6M+jF5uLbN5xDshw0=
-=sGva
+iHUEARYKAB0WIQTzuemQ5MNmv1KDYgZGsuBr+XfY+gUCaziMYAAKCRBGsuBr+XfY
++oINAQDojn96R0UuW9+YGlTLXTH9VUHdsWymbckgb1PKBze5lgD/U+Sfl1tE/3/e
+xMEEDl1vMtvP9hCWuOAWL/BoU+kcLgI=
+=/BeU
 -----END PGP SIGNATURE-----
