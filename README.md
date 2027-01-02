@@ -15,12 +15,19 @@ Stable updates for installed Luma OS 1.0 amd64 only. This package replaces the o
 - **Taskbar page:** move the top bar between the top and bottom of the screen, change top-bar size and icon size, choose auto-hide behaviour, pick a clock format, and resize or hide the dock.
 - **Touchpad and gestures:** enable or disable the touchpad, tap to click, natural scrolling, disable-while-typing and the scroll method. Three- and four-finger swipes can switch workspaces, open Window Overview or show the desktop. A bundled helper applies the settings and reads swipe gestures directly from the touchpad.
 
+## 1.0.3 — Luma Office
+
+- **Luma apps in as defaults:** at sign-in, Luma Notes, Files, Photos, Media, Reader, Writer, Sheets and Slides become the default handlers for their document types. A choice you already made yourself is kept. Browser and email stay untouched because Luma has no equivalent yet.
+- **Writer outline:** a new outline button lists every Title and Heading in the document. Click a section to jump the caret straight to it; the list follows your edits.
+- **Sheets formulas:** new COUNTIF, SUMIF, AVERAGEIF, COUNTBLANK, LARGE, SMALL, AND, OR, NOT, SIGN, ROUNDUP, ROUNDDOWN, TRUNC, CEILING, FLOOR, STDEV, STDEVP, VAR and VARP. Criteria ranges use the calculated value of formula cells, and broken cells are skipped.
+- **Slides:** eight themes with four new ones (Ember, Lagoon, Orchid, Graphite). Bodies understand Markdown-style formatting - `-` for bullets, `**bold**`, `*italic*`, `__underline__` and `` `code` `` - in thumbnails, Present mode and PDF export. Present mode adds a gentle fade between slides, skipped when Reduce motion is on.
+
 ## One-time installation
 
-Download [luma-desktop_1.0.2_amd64.deb](https://miteshdevloper.github.io/luma-updates/luma-desktop_1.0.2_amd64.deb) in Firefox or copy it from another computer using a data drive. Open a terminal in the folder containing the file. Compare the SHA-256 below with the release announcement from LJ Studio before installing.
+Download [luma-desktop_1.0.3_amd64.deb](https://miteshdevloper.github.io/luma-updates/luma-desktop_1.0.3_amd64.deb) in Firefox or copy it from another computer using a data drive. Open a terminal in the folder containing the file. Compare the SHA-256 below with the release announcement from LJ Studio before installing.
 
 ```sh
-echo 'f29310235ef93339f686ff18ac9a2c05d9a16a9337334c22096d59d2cf3fe7ed  luma-desktop_1.0.2_amd64.deb' | sha256sum -c - && sudo apt install ./luma-desktop_1.0.2_amd64.deb
+echo '4c62e6dbbffba3dca5e5ffd62e3dfe918682b57d027894c8575a8a8113e36471  luma-desktop_1.0.3_amd64.deb' | sha256sum -c - && sudo apt install ./luma-desktop_1.0.3_amd64.deb
 ```
 
 If verification fails, stop. Sign out and back in after installation. The package includes the public archive key and configures APT to use the stable channel. The first download relies on your independent checksum check; subsequent updates use signed APT metadata.

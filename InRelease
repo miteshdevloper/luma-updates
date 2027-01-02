@@ -2,24 +2,24 @@
 Hash: SHA512
 
 Architectures: amd64
-Date: Sat, 02 Jan 2027 05:34:24 +0000
+Date: Sat, 02 Jan 2027 06:29:18 +0000
 Origin: LJ-Studio-Luma
 MD5Sum:
- 04ec16ab7e6db6d746b49bd250cc8395             1180 Packages
- cbee8b2a091d19ac8d0760a22a136892              542 Packages.gz
+ 8510967b8b88675fc7c845916ecc8485             1770 Packages
+ 57ea4f30c56a1e1bf4a119b2aa8582cf              645 Packages.gz
 SHA1:
- 48bc38e1de4f2b19a068085f0412e1c3ab7b7438             1180 Packages
- 1c8fc2c0432561c5d06511881cec30a66659c3b9              542 Packages.gz
+ adb8b87d8133a082646fe31bb4d7b3abf73edc8f             1770 Packages
+ 3a3ff7c7db72db46af2892560c5f59bdcf46c950              645 Packages.gz
 SHA256:
- 292b2c8285f86826e3057158bc1968f2c7f7982508fbc129688f3f2c458d4432             1180 Packages
- 6e14482b1b8fee9dd816e6972920f7b2beebc0d0d69b5a1b334346e6f25da928              542 Packages.gz
+ 77d04d229ee079135e7d5371eab957610115885a45a4b510b48b5164e373e184             1770 Packages
+ 63b5c117b2ea314d233c7b38b00c6a60d58e1ee412183b8ff854bbf81e222a28              645 Packages.gz
 SHA512:
- 895bf54cd57ae21127cc1cf545f850ad9a6951ff0b84a2c1ec1409212b1555ef8809ce0eb9ac94c6ba7d1020733f79d2250d3bd87c4723d02baaaedc1fee268c             1180 Packages
- 48a188910775104a1c79879aef7f30a04c4278ffa28bf0ea57c1cf6e7123a32e8aea9046cb669e1e03087d1f1f8d7623d351880e79f632199fa324cd10a5b5c3              542 Packages.gz
+ 185974246d1eed790998ca527a91d69a813ad4878fb45b943fc678154caadb85953facc29cd212a964e62a6ed74539a7b3581e5530491c819d8b32d9ae98e179             1770 Packages
+ 055902babb7063f454297b2a174b61b8d7a2a2eb187d2339b792ee7bf7a23cdb01934fc0379948407d706ee52a571ff5497eca896040df5b136a06973d810920              645 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTzuemQ5MNmv1KDYgZGsuBr+XfY+gUCaziMYAAKCRBGsuBr+XfY
-+oINAQDojn96R0UuW9+YGlTLXTH9VUHdsWymbckgb1PKBze5lgD/U+Sfl1tE/3/e
-xMEEDl1vMtvP9hCWuOAWL/BoU+kcLgI=
-=/BeU
+iHUEARYKAB0WIQTzuemQ5MNmv1KDYgZGsuBr+XfY+gUCaziZPgAKCRBGsuBr+XfY
++qzFAQCz6589yzCqddREHB0+DZ66Zh0Hug+p5Y/sRgseCoc87gD+Lg/OdMCoGKSr
+yc5mesCjmrielrmlAwvXuH3V67PpAwE=
+=4rJL
 -----END PGP SIGNATURE-----
